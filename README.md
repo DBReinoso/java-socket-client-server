@@ -1,16 +1,22 @@
 # Java Socket Client-Server
 
-Proyecto realizado durante el ciclo DAM para practicar comunicación cliente-servidor mediante sockets TCP en Java.
+Proyecto académico desarrollado durante el ciclo DAM para practicar comunicación cliente-servidor mediante sockets TCP en Java.
 
-## Tecnologías utilizadas
+## Tecnologías
 - Java
 - Programación orientada a objetos
-- Sockets TCP
+- TCP Sockets
+- Arquitectura cliente-servidor
 
 ## Funcionalidades
-- Comunicación entre cliente y servidor
-- Interacción mediante consola
-- Gestión básica de mensajes
+- Conexión entre cliente y servidor
+- Intercambio de mensajes mediante consola
+- Gestión básica de comunicación TCP
 
-## Objetivo
-Practicar conceptos básicos de networking y comunicación cliente-servidor.
+## Objetivos del proyecto
+- Comprender el funcionamiento de sockets en Java
+- Practicar arquitectura cliente-servidor
+- Trabajar comunicación de red básica
+
+## Autor
+David Barrera Reinoso
